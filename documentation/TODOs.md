@@ -9,9 +9,8 @@ Help visitors meet the golden retrievers, explore litters, learn about Rose Cree
 
 ## 1. Choose hosting and a domain
 
-- [ ] Decide whether manually maintained content can support the first public release. List which services are needed now and which can wait for inquiries and admin.
-- [ ] Review [Tim’s GitHub Pages project](https://github.com/etler/fourstreamskitchen) for reusable deployment steps. Compare GitHub Pages, Cloudflare, AWS S3, GCP, and a cloud server with a load balancer. Evaluate Kubernetes only if the workload justifies it.
-- [ ] Estimate monthly costs for both the initial and full site. Include domain renewal spread over 12 months, hosting, photo storage, bandwidth, database, backups, and email. Keep the total **under $20 per month**. Record the choice and trade-offs in an ADR.
+- [x] Choose static hosting for manually maintained content and plan the later API, database and photo storage. See [ADR 0002](adrs/0002-hosting-and-firestore.md) for alternatives and monthly estimates.
+- [ ] Confirm actual renewal and service costs against the **under $20 per month** budget before enabling each service.
 - [ ] Check availability and renewal prices for `rosecreekgolden.com`, `rosecreekgoldens.com`, `rosecreekgoldenretriever.com`, and `rosecreekgoldenretrievers.com`. Register the chosen domain and assign responsibility for renewal.
 
 ## 2. Publish Coming Soon
@@ -32,7 +31,7 @@ Help visitors meet the golden retrievers, explore litters, learn about Rose Cree
 ## 4. Accept inquiries
 
 - [ ] Decide who receives inquiries and whether to use email, Google Sheets, or both. Document what is collected, who has access, and when records are deleted.
-- [ ] Implement the submission handler. Replace the hard-coded localhost URL with deployment configuration. If using NestJS, align the client with the API’s `/v0` prefix and allow the deployed frontend origin.
+- [ ] Implement the submission handler. Replace the hard-coded localhost URL with deployment configuration. Deploy NestJS to Cloud Run with Firestore and align the client with the API’s `/v0` prefix and allow the deployed frontend origin.
 - [ ] Add server-side validation, spam controls, and clear success and retry messages.
 - [ ] Before enabling the form publicly, send a test inquiry from the deployed site and confirm receipt with the intended recipient. Simulate a delivery failure and verify the visitor sees a useful error.
 
