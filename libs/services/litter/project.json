@@ -12,9 +12,6 @@
       "options": {
         "jestConfig": "libs/services/litter/jest.config.ts"
       }
-    },
-    "lint": {
-      "executor": "@nx/eslint:lint"
     }
   }
 }

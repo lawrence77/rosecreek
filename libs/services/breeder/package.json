@@ -6,6 +6,9 @@
   "main": "./src/index.js",
   "types": "./src/index.d.ts",
   "dependencies": {
-    "tslib": "^2.3.0"
+    "@angular/core": "~22.3.4",
+    "@rosecreek/breeder-model": "0.0.1",
+    "rxjs": "~7.8.2",
+    "tslib": "^2.9.1"
   }
 }

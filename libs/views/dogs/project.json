@@ -12,9 +12,6 @@
       "options": {
         "jestConfig": "libs/pages/dogs/jest.config.ts"
       }
-    },
-    "lint": {
-      "executor": "@nx/eslint:lint"
     }
   }
 }
