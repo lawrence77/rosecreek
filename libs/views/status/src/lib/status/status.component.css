@@ -1,0 +1,108 @@
+main {
+  box-sizing: border-box;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(3rem, 7vw, 8rem);
+  padding: 4rem 6vw;
+  color: #233f35;
+  background: #faf6ea;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.portrait {
+  width: min(37vw, 29rem);
+  border-radius: 50% 50% 6px 6px / 44% 44% 6px 6px;
+  overflow: hidden;
+  outline: 1px solid #b88f5c;
+  outline-offset: 8px;
+}
+
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 400 / 460;
+  object-fit: cover;
+}
+
+.copy {
+  max-width: 45vw;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 0 1.6rem;
+  color: #914722;
+  font: bold 0.78rem/1.4 system-ui, sans-serif;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: '';
+  width: 3rem;
+  height: 1px;
+  background: currentColor;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(3rem, 8vw, 7rem);
+  line-height: 0.97;
+  letter-spacing: -0.055em;
+  font-weight: normal;
+}
+
+em {
+  display: block;
+  color: #a85b30;
+}
+
+.intro {
+  max-width: 35ch;
+  font-size: clamp(1.1rem, 1.6vw, 1.35rem);
+  line-height: 1.55;
+  margin: 1.6rem 0;
+}
+
+@media (max-width: 740px) {
+  main {
+    flex-direction: column;
+    text-align: center;
+    gap: 2.4rem;
+    padding: 2.5rem 6vw 2rem;
+  }
+
+  .portrait {
+    width: min(62vw, 32svh, 18rem);
+  }
+
+  .copy {
+    max-width: 100%;
+  }
+
+  .eyebrow {
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+
+  .eyebrow::after {
+    content: '';
+    width: 3rem;
+    height: 1px;
+    background: currentColor;
+  }
+
+  h1 {
+    font-size: clamp(2.7rem, 14vw, 4.5rem);
+  }
+
+  .intro {
+    margin: 1.2rem auto;
+  }
+}

@@ -39,6 +39,7 @@ Dependency Managing
 Util Services
 Metrics
 Reporting
+Certificates
 [Local Setup](./documentation/setup/local.md)
 
 ### Infrastructure
