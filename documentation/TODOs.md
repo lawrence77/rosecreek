@@ -17,7 +17,8 @@ Help visitors meet the golden retrievers, explore litters, learn about Rose Cree
 ## 2. Publish Coming Soon
 
 - [ ] Build a Coming Soon page with an optimized photo of Violet and descriptive alt text.
-- [ ] Before the first release, automate pull request builds and tests, preferably with GitHub Actions. Configure deployment from approved changes and document [CI and deployment](setup/ci.md).
+- [ ] Verify the [GitHub Actions build and test check](setup/ci.md) on a pull request and on main.
+- [ ] Configure deployment from approved changes and document it in the [CI guide](setup/ci.md).
 - [ ] Configure DNS and HTTPS. Choose the primary domain and redirect the alternate www or bare domain to it.
 - [ ] Deploy through the pipeline. Check the public address and Violet’s photo on a phone and desktop. Rehearse rollback and document it in a runbook.
 

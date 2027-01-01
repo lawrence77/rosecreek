@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "emitDecoratorMetadata": false,
+    "types": ["jest", "node"]
+  },
+  "include": ["apps/rosecreek-web/src/**/*.ts", "libs/**/*.ts"]
+}
