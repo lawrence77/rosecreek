@@ -16,11 +16,11 @@ Help visitors meet the golden retrievers, explore litters, learn about Rose Cree
 
 ## 2. Publish Coming Soon
 
-- [ ] Build a Coming Soon page with an optimized photo of Violet and descriptive alt text.
+- [x] Use the approved swimming golden retriever artwork and descriptive alt text on the Coming Soon page.
 - [ ] Verify the [GitHub Actions build and test check](setup/ci.md) on a pull request and on main.
 - [ ] Configure deployment from approved changes and document it in the [CI guide](setup/ci.md).
 - [ ] Configure DNS and HTTPS. Choose the primary domain and redirect the alternate www or bare domain to it.
-- [ ] Deploy through the pipeline. Check the public address and Violet’s photo on a phone and desktop. Rehearse rollback and document it in a runbook.
+- [ ] Deploy through the pipeline. Check the public address and the portrait on a phone and desktop. Rehearse rollback and document it in a runbook.
 
 ## 3. Launch the public site
 

@@ -30,6 +30,7 @@
       "@rosecreek/submit-inquiry": [
         "libs/services/submit-inquiry/src/index.ts"
       ],
+      "@rosecreek/status": ["libs/views/status/src/index.ts"],
       "@rosecreek/ui": ["libs/shared/ui/src/index.ts"],
       "@rosecreek/updates": ["libs/views/updates/src/index.ts"]
     }

@@ -1,33 +1,8 @@
-import { Route } from '@angular/router';
+import { Routes } from '@angular/router';
+import { StatusComponent } from '@rosecreek/status';
 
-export const appRoutes: Route[] = [
-  {
-    path: '',
-    redirectTo: '/dogs',
-    pathMatch: 'full',
-  },
-  {
-    path: 'dogs',
-    loadComponent: () => import('@rosecreek/dogs').then((m) => m.DogsComponent),
-  },
-  {
-    path: 'litters',
-    loadComponent: () =>
-      import('@rosecreek/litters').then((m) => m.LittersComponent),
-  },
-  {
-    path: 'updates',
-    loadComponent: () =>
-      import('@rosecreek/updates').then((m) => m.UpdatesComponent),
-  },
-  {
-    path: 'about',
-    loadComponent: () =>
-      import('@rosecreek/about-us').then((m) => m.AboutUsComponent),
-  },
-  {
-    path: 'inquiries',
-    loadComponent: () =>
-      import('@rosecreek/inquiries').then((m) => m.InquiriesComponent),
-  },
+// Keep full-site.routes.ts out of the public build until the content is approved.
+export const appRoutes: Routes = [
+  { path: '', component: StatusComponent, pathMatch: 'full' },
+  { path: '**', redirectTo: '' },
 ];
