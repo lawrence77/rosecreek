@@ -50,20 +50,15 @@ Expect six successful builds covering the Angular web app, NestJS API, and four 
 
 ## 4. Start development
 
-In one terminal, start the API.
+From the repository root, start Angular and NestJS together.
 
 ```sh
-npx nx serve rosecreek-api
+npm run start
 ```
 
-In a second terminal at the repository root, select Node and start Angular.
+Stop both servers with Ctrl+C. To start just one, use `npx nx serve rosecreek-web` or `npx nx serve rosecreek-api`.
 
-```sh
-nvm use 26.15.1
-npx nx serve rosecreek-web
-```
-
-Open [the web app](http://localhost:4200/) and [the API greeting](http://localhost:3000/v0). The API should return `{"message":"Hello API"}`. This check needs no database or cloud credentials. Dogs, litters, inquiries, authentication, and file handling are currently disabled in the API. Stop each server with Ctrl+C.
+Open [the web app](http://localhost:4200/) and [the API greeting](http://localhost:3000/v0). The API should return `{"message":"Hello API"}`. This check needs no database or cloud credentials. Dogs, litters, inquiries, authentication, and file handling are currently disabled in the API.
 
 ## Troubleshooting
 
