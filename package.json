@@ -2,7 +2,10 @@
   "name": "@rosecreek/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "start": "nx run-many -t serve --projects=rosecreek-web,rosecreek-api --parallel=2",
+    "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js --runInBand"
+  },
   "private": true,
   "dependencies": {
     "@angular/common": "~22.3.4",
