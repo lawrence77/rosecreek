@@ -35,3 +35,21 @@ jobs:
         run: npx nx run-many -t build --parallel=2
       - name: Run unit tests
         run: npm test -- --ci
+      - name: Validate Cloudflare assets
+        run: |
+          test -s dist/apps/rosecreek-web/browser/index.html
+          npx wrangler deploy --dry-run
+      - name: Publish verified site to Cloudflare
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [[ -z "$CLOUDFLARE_ACCOUNT_ID" && -z "$CLOUDFLARE_API_TOKEN" ]]; then
+            echo "::notice::Deployment skipped until Cloudflare credentials are configured."
+            echo "Cloudflare deployment skipped (no credentials)." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          : "${CLOUDFLARE_ACCOUNT_ID:?Missing Cloudflare account ID}"
+          : "${CLOUDFLARE_API_TOKEN:?Missing Cloudflare API token}"
+          npx wrangler deploy
