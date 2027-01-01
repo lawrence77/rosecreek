@@ -35,4 +35,4 @@ At 100 document reads per visitor, ten daily visitors use 1,000 of Firestore's 5
 - MongoDB Atlas also supports document records. Firestore keeps API and database administration together. Neon or Cloud SQL would suit complex relationships better. Revisit PostgreSQL if pedigree reporting becomes important.
 - Cloud Run may respond slowly after idle periods. Firestore bills by operation beyond its allowances. Watch for repeated reads, bots and growing photo traffic. A frontend rollback cannot restore deleted data.
 
-See the [roadmap](../TODOs.md) for remaining launch checks and domain selection.
+See the [roadmap](../TODOs.md) for remaining launch checks and the [domain record](../infrastructure/domain.md) for registration details.

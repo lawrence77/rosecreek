@@ -11,7 +11,8 @@ Help visitors meet the golden retrievers, explore litters, learn about Rose Cree
 
 - [x] Choose static hosting for manually maintained content and plan the later API, database and photo storage. See [ADR 0002](adrs/0002-hosting-and-firestore.md) for alternatives and monthly estimates.
 - [ ] Confirm actual renewal and service costs against the **under $20 per month** budget before enabling each service.
-- [ ] Check availability and renewal prices for `rosecreekgolden.com`, `rosecreekgoldens.com`, `rosecreekgoldenretriever.com`, and `rosecreekgoldenretrievers.com`. Register the chosen domain and assign responsibility for renewal.
+- [x] Register [`rosecreekgoldens.com`](infrastructure/domain.md) with Cloudflare Registrar.
+- [ ] Assign renewal responsibility and record the renewal date, price and auto-renewal setting in the [domain record](infrastructure/domain.md).
 
 ## 2. Publish Coming Soon
 

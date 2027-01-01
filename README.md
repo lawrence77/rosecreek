@@ -43,5 +43,6 @@ Reporting
 
 ### Infrastructure
 
+[Domain](./documentation/infrastructure/domain.md)
 Containerization 
 Cloud (AWS/Azure/GCP)
