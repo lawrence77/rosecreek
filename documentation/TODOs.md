@@ -17,8 +17,9 @@ Help visitors meet the golden retrievers, explore litters, learn about Rose Cree
 ## 2. Publish Coming Soon
 
 - [x] Use the approved swimming golden retriever artwork and descriptive alt text on the Coming Soon page.
-- [ ] Verify the [GitHub Actions build and test check](setup/ci.md) on a pull request and on main.
-- [ ] Configure deployment from approved changes and document it in the [CI guide](setup/ci.md).
+- [x] Verify the [GitHub Actions build and test check](setup/ci.md) on a pull request and on main.
+- [x] Configure deployment from main and document it in the [CI guide](setup/ci.md).
+- [ ] Configure Cloudflare credentials in GitHub Actions and verify a successful deployment to the temporary workers.dev address.
 - [ ] Configure DNS and HTTPS. Choose the primary domain and redirect the alternate www or bare domain to it.
 - [ ] Deploy through the pipeline. Check the public address and the portrait on a phone and desktop. Rehearse rollback and document it in a runbook.
 
